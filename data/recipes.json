@@ -1,0 +1,636 @@
+[
+  {
+    "id": "1",
+    "slug": "sourdough-bread",
+    "title": "Gluten-Free Sourdough Bread",
+    "shortDescription": "A crusty, tangy loaf with an open crumb — you won't believe it's gluten-free.",
+    "description": "This gluten-free sourdough takes patience but rewards you with a deeply flavoured, chewy crust and an airy, open crumb. Made with a blend of rice flour, tapioca starch, and psyllium husk, it mimics the structure of traditional sourdough beautifully. Perfect sliced thick with salted butter on a lazy Nordic morning.",
+    "ingredients": [
+      "300 g white rice flour",
+      "100 g tapioca starch",
+      "50 g potato starch",
+      "2 tsp psyllium husk powder",
+      "1½ tsp fine sea salt",
+      "1 tsp active dry yeast",
+      "1 tbsp apple cider vinegar",
+      "350 ml warm water (40 °C)",
+      "1 tbsp olive oil"
+    ],
+    "steps": [
+      "Whisk together rice flour, tapioca starch, potato starch, psyllium husk, and salt in a large bowl.",
+      "In a separate jug, dissolve yeast in warm water and let sit for 5 minutes until foamy.",
+      "Add the yeast water, apple cider vinegar, and olive oil to the dry ingredients. Mix until a sticky dough forms.",
+      "Cover the bowl with a damp cloth and let rise in a warm spot for 1½ hours, until roughly doubled.",
+      "Shape the dough into an oval and place in a floured banneton or a bowl lined with a floured cloth.",
+      "Cover and refrigerate overnight (8–12 hours) for a slow cold proof.",
+      "Preheat oven to 240 °C with a Dutch oven inside for 30 minutes.",
+      "Turn the dough onto baking paper, score the top with a sharp blade, and lower it into the hot Dutch oven.",
+      "Bake covered for 25 minutes, then remove the lid and bake a further 20–25 minutes until deeply golden.",
+      "Cool completely on a wire rack before slicing — at least 1 hour."
+    ],
+    "tips": [
+      "Psyllium husk is essential — it acts as the gluten network that holds everything together.",
+      "For extra tang, use a gluten-free sourdough starter instead of instant yeast.",
+      "Score boldly: GF doughs expand differently, so a deep slash gives the loaf room to spring."
+    ],
+    "commonMistakes": [
+      "Cutting the loaf too soon — the crumb sets as it cools. Be patient.",
+      "Skipping the cold proof — this step develops flavour and improves texture dramatically.",
+      "Using too much flour when shaping — this makes the crust dry and crumbly."
+    ],
+    "substitutions": [
+      "Tapioca starch → arrowroot starch (1:1)",
+      "Potato starch → cornstarch (1:1)",
+      "Olive oil → melted coconut oil or butter"
+    ],
+    "tags": ["bread", "dairy-free", "fermented", "weekend-project"],
+    "difficulty": "hard",
+    "time": 180,
+    "servings": 8,
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=900&auto=format&fit=crop&q=80",
+    "glutenFree": true,
+    "dairyFree": true,
+    "fiveIngredients": false,
+    "featured": true,
+    "category": "bread"
+  },
+  {
+    "id": "2",
+    "slug": "lemon-almond-cake",
+    "title": "Lemon & Almond Cake",
+    "shortDescription": "Moist, golden, and sunshine-bright — the cake that won't last a day.",
+    "description": "This Scandinavian-inspired almond cake is naturally gluten-free thanks to ground almonds in place of flour. Fragrant with lemon zest and vanilla, it stays wonderfully moist for days. Serve warm with crème fraîche and a dusting of icing sugar for an effortlessly elegant dessert.",
+    "ingredients": [
+      "200 g ground almonds (almond flour)",
+      "3 large eggs, room temperature",
+      "150 g caster sugar",
+      "Zest of 2 lemons",
+      "2 tbsp fresh lemon juice",
+      "1 tsp vanilla extract",
+      "½ tsp baking powder (certified GF)",
+      "Pinch of fine salt",
+      "Icing sugar to serve",
+      "Crème fraîche to serve"
+    ],
+    "steps": [
+      "Preheat oven to 175 °C. Grease a 20 cm springform tin and line the base with baking paper.",
+      "Beat eggs and sugar together with an electric whisk for 4–5 minutes until pale, thick, and ribbon-like.",
+      "Fold in lemon zest, lemon juice, and vanilla extract.",
+      "Gently fold in ground almonds, baking powder, and salt until just combined — do not overmix.",
+      "Pour the batter into the prepared tin and smooth the top.",
+      "Bake for 28–32 minutes until a skewer inserted in the centre comes out clean.",
+      "Allow to cool in the tin for 10 minutes, then turn out onto a wire rack.",
+      "Dust generously with icing sugar. Serve with crème fraîche."
+    ],
+    "tips": [
+      "Ground almonds should be as fine as flour for the best crumb.",
+      "Room-temperature eggs whisk faster and incorporate more air.",
+      "This cake is even better the next day — wrap it and it stays moist."
+    ],
+    "commonMistakes": [
+      "Overmixing — stir just until combined to keep it light.",
+      "Opening the oven door too early — let it bake undisturbed.",
+      "Using blanched almonds without checking they're finely ground."
+    ],
+    "substitutions": [
+      "Almond flour → hazelnut flour or mixed nut flour (1:1)",
+      "Lemon → lime or orange zest and juice",
+      "Crème fraîche → Greek yogurt or sour cream"
+    ],
+    "tags": ["dessert", "cake", "lemon", "almond"],
+    "difficulty": "easy",
+    "time": 50,
+    "servings": 8,
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=900&auto=format&fit=crop&q=80",
+    "glutenFree": true,
+    "dairyFree": false,
+    "fiveIngredients": false,
+    "featured": true,
+    "category": "dessert"
+  },
+  {
+    "id": "3",
+    "slug": "buckwheat-blueberry-pancakes",
+    "title": "Buckwheat Blueberry Pancakes",
+    "shortDescription": "Hearty, nutty, and stacked high — the perfect slow-morning breakfast.",
+    "description": "Despite its name, buckwheat is completely gluten-free and brings a wonderful nutty flavour to these fluffy pancakes. Combined with berries and a touch of vanilla, they're naturally sweet and sustaining. Serve warm with maple syrup and fresh berries for a Nordic breakfast celebration.",
+    "ingredients": [
+      "200 g buckwheat flour (GF)",
+      "100 g corn flour or polenta",
+      "2 tbsp sugar",
+      "1½ tsp baking powder (GF)",
+      "½ tsp fine salt",
+      "2 large eggs",
+      "240 ml buttermilk",
+      "1 tsp vanilla extract",
+      "2 tbsp melted butter",
+      "150 g fresh blueberries",
+      "Butter for cooking",
+      "Maple syrup to serve"
+    ],
+    "steps": [
+      "In a large bowl, whisk buckwheat flour, corn flour, sugar, baking powder, and salt.",
+      "In a separate bowl, beat eggs with buttermilk, vanilla, and melted butter.",
+      "Pour wet ingredients into dry and fold together until just combined — lumps are fine.",
+      "Let batter rest for 5 minutes.",
+      "Heat a non-stick griddle or frying pan over medium heat and lightly butter it.",
+      "Pour ¼ cup batter per pancake onto the hot griddle.",
+      "Sprinkle blueberries onto each pancake and cook 2–3 minutes until bubbles form on the surface.",
+      "Flip and cook another 1–2 minutes until golden.",
+      "Stack warm and serve immediately with maple syrup and extra berries."
+    ],
+    "tips": [
+      "Don't overmix — lumpy batter makes fluffier pancakes.",
+      "If batter is too thick, thin with a splash more buttermilk.",
+      "Make pancakes ahead and freeze them; reheat in a toaster."
+    ],
+    "commonMistakes": [
+      "Overmixing the batter — this makes pancakes tough and dense.",
+      "Flipping too early — wait for bubbles to form first.",
+      "Adding berries after pouring — they sink instead of staying on top."
+    ],
+    "substitutions": [
+      "Buckwheat flour → GF oat flour or rice flour",
+      "Blueberries → raspberries, blackberries, or bananas",
+      "Buttermilk → milk mixed with 1 tbsp lemon juice (let sit 5 min)"
+    ],
+    "tags": ["breakfast", "pancakes", "blueberry", "dairy-free-option"],
+    "difficulty": "easy",
+    "time": 25,
+    "servings": 4,
+    "image": "https://images.unsplash.com/photo-1567327613485-f435ebee5d63?w=900&auto=format&fit=crop&q=80",
+    "glutenFree": true,
+    "dairyFree": false,
+    "fiveIngredients": false,
+    "featured": true,
+    "category": "breakfast"
+  },
+  {
+    "id": "4",
+    "slug": "hearty-minestrone-soup",
+    "title": "Hearty Minestrone Soup",
+    "shortDescription": "A vegetable-packed Italian classic brimming with beans, pasta, and fresh herbs.",
+    "description": "This rustic minestrone is pure comfort in a bowl. Loaded with seasonal vegetables, creamy beans, and gluten-free pasta, it's naturally hearty and endlessly customizable. Finish each bowl with a generous drizzle of olive oil and fresh basil for that authentic Italian touch.",
+    "ingredients": [
+      "2 tbsp olive oil",
+      "1 large onion, diced",
+      "3 garlic cloves, minced",
+      "2 carrots, diced",
+      "2 celery stalks, diced",
+      "3 potatoes, cubed",
+      "200 g green beans, chopped",
+      "1 x 400g can borlotti beans",
+      "1 x 400g can diced tomatoes",
+      "1 litre vegetable broth",
+      "200 g GF pasta",
+      "2 tsp dried oregano",
+      "Salt and pepper to taste",
+      "Fresh basil to serve",
+      "Parmesan to serve"
+    ],
+    "steps": [
+      "Heat oil in a large pot and sauté onion, garlic, carrots, and celery for 5 minutes until softened.",
+      "Add potatoes and green beans, cook for 3 minutes.",
+      "Add tomatoes, broth, beans, and oregano. Bring to a boil.",
+      "Reduce heat and simmer for 20 minutes until vegetables are tender.",
+      "Add GF pasta and cook per package instructions (usually 8–10 minutes).",
+      "Season generously with salt and pepper to taste.",
+      "Serve hot, garnished with fresh basil and shaved Parmesan."
+    ],
+    "tips": [
+      "This soup freezes beautifully — add pasta only if reheating.",
+      "Use whatever vegetables you have on hand — minestrone is forgiving.",
+      "Let it sit overnight; the flavours deepen."
+    ],
+    "commonMistakes": [
+      "Cooking pasta in the soup too long — add it in the final minutes.",
+      "Underseasoning — taste and adjust generously.",
+      "Not adding pasta water to the soup if it seems too thick."
+    ],
+    "substitutions": [
+      "Borlotti beans → cannellini or chickpeas",
+      "GF pasta → rice noodles or omit entirely",
+      "Green beans → zucchini, spinach, or kale"
+    ],
+    "tags": ["soup", "vegetarian", "budget-friendly", "lunch"],
+    "difficulty": "easy",
+    "time": 45,
+    "servings": 6,
+    "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=900&auto=format&fit=crop&q=80",
+    "glutenFree": true,
+    "dairyFree": false,
+    "fiveIngredients": false,
+    "featured": true,
+    "category": "soup"
+  },
+  {
+    "id": "5",
+    "slug": "dark-chocolate-lava-cakes",
+    "title": "Dark Chocolate Lava Cakes",
+    "shortDescription": "Decadent chocolate cakes with a molten centre — dinner party perfection.",
+    "description": "These individual flourless chocolate cakes are naturally gluten-free and deliciously dramatic. When you cut into them, the warm chocolate centre flows out like lava. A celebration in a cake, best served with a scoop of vanilla ice cream and a dusting of cocoa powder.",
+    "ingredients": [
+      "100 g dark chocolate (70%), chopped",
+      "75 g butter",
+      "2 large eggs",
+      "2 tbsp caster sugar",
+      "1 tsp vanilla extract",
+      "Pinch of sea salt",
+      "Butter to grease ramekins",
+      "Cocoa powder to dust",
+      "Vanilla ice cream to serve"
+    ],
+    "steps": [
+      "Preheat oven to 200 °C. Grease 2 ramekins (200 ml each) with butter and dust with cocoa powder.",
+      "Melt chocolate and butter together in a heatproof bowl over simmering water or use a microwave, stirring until smooth.",
+      "Whisk eggs, sugar, and vanilla together with an electric whisk for 3–4 minutes until pale and fluffy.",
+      "Fold the chocolate mixture gently into the egg mixture along with sea salt until just combined.",
+      "Divide between the prepared ramekins.",
+      "Bake for 12–14 minutes — the top should be set but the centre still trembles slightly.",
+      "Run a knife around the edges and invert onto serving plates.",
+      "Serve immediately with a scoop of ice cream."
+    ],
+    "tips": [
+      "The key is timing — test doneness by gently shaking the ramekin. The centre should wobble slightly.",
+      "Prep batter ahead and refrigerate; bake when ready to serve.",
+      "Use good-quality chocolate — it makes all the difference."
+    ],
+    "commonMistakes": [
+      "Overbaking — the centre needs to be slightly underdone.",
+      "Not preheating the oven — consistency is key.",
+      "Using chocolate that's too high a cocoa percentage — it can be bitter."
+    ],
+    "substitutions": [
+      "Dark chocolate → milk chocolate (70/30 dark)",
+      "Vanilla ice cream → crème fraîche or Greek yogurt",
+      "Cocoa powder → chopped hazelnuts"
+    ],
+    "tags": ["dessert", "chocolate", "dinner-party", "quick"],
+    "difficulty": "medium",
+    "time": 30,
+    "servings": 2,
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=900&auto=format&fit=crop&q=80",
+    "glutenFree": true,
+    "dairyFree": false,
+    "fiveIngredients": false,
+    "featured": true,
+    "category": "dessert"
+  },
+  {
+    "id": "6",
+    "slug": "cauliflower-pizza",
+    "title": "Crispy Cauliflower Pizza",
+    "shortDescription": "A lighter take on pizza night — cauliflower crust with endless topping possibilities.",
+    "description": "This innovative crust combines riced cauliflower with cheese and psyllium husk to create a surprisingly sturdy and delicious gluten-free base. Topped with fresh mozzarella, basil, and your favourite toppings, it's a crowd-pleaser that happens to be good for you.",
+    "ingredients": [
+      "600 g cauliflower, riced",
+      "50 g psyllium husk powder",
+      "100 g mozzarella cheese, grated",
+      "50 g Parmesan cheese, grated",
+      "1 egg",
+      "2 tbsp Italian seasoning",
+      "Salt and pepper",
+      "200 ml tomato sauce",
+      "150 g fresh mozzarella",
+      "Fresh basil",
+      "2 tbsp olive oil",
+      "Toppings of choice"
+    ],
+    "steps": [
+      "Preheat oven to 220 °C and line a baking tray with baking paper.",
+      "Steam riced cauliflower for 5 minutes, then squeeze very dry in a clean tea towel (this is crucial).",
+      "Mix cauliflower, psyllium husk, grated mozzarella, Parmesan, egg, Italian seasoning, salt, and pepper in a bowl.",
+      "Spread the mixture onto the prepared tray, shaping into a pizza round about 1 cm thick.",
+      "Bake for 25–30 minutes until golden and firm at the edges.",
+      "Remove from oven, spread tomato sauce over, add toppings, and top with fresh mozzarella.",
+      "Return to oven for 12–15 minutes until the cheese melts and browns slightly.",
+      "Cool for 2 minutes, top with fresh basil, slice, and serve."
+    ],
+    "tips": [
+      "Squeezing the cauliflower dry is essential for crispiness — use a clean tea towel and really squeeze.",
+      "Psyllium husk is the secret ingredient that makes this crust hold together.",
+      "Prebake the crust before adding toppings for a crispier base."
+    ],
+    "commonMistakes": [
+      "Not drying the cauliflower properly — too much moisture leads to a soggy crust.",
+      "Skipping psyllium husk — without it, the crust crumbles.",
+      "Overloading with toppings — less is more for staying crispy."
+    ],
+    "substitutions": [
+      "Psyllium husk → ground flaxseed (1:1)",
+      "Fresh mozzarella → ricotta or goat cheese",
+      "Tomato sauce → pesto or white sauce"
+    ],
+    "tags": ["pizza", "vegetable", "quick-dinner", "dairy-free-option"],
+    "difficulty": "medium",
+    "time": 60,
+    "servings": 2,
+    "image": "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=900&auto=format&fit=crop&q=80",
+    "glutenFree": true,
+    "dairyFree": false,
+    "fiveIngredients": false,
+    "featured": true,
+    "category": "dinner"
+  },
+  {
+    "id": "7",
+    "slug": "quinoa-tabbouleh",
+    "title": "Quinoa Tabbouleh",
+    "shortDescription": "A vibrant, herb-forward salad that celebrates fresh Mediterranean flavours.",
+    "description": "This Middle Eastern–inspired salad swaps couscous for protein-rich quinoa, creating a naturally gluten-free bowl bursting with fresh parsley, mint, tomatoes, and a bright lemon dressing. It's light, refreshing, and perfect for lunch, picnics, or as a side dish.",
+    "ingredients": [
+      "200 g quinoa, uncooked",
+      "400 ml vegetable broth",
+      "400 g cherry tomatoes, halved",
+      "1 cucumber, finely diced",
+      "100 g fresh parsley, finely chopped",
+      "50 g fresh mint, finely chopped",
+      "4 spring onions, thinly sliced",
+      "Juice of 2 lemons",
+      "4 tbsp extra virgin olive oil",
+      "1 tsp ground cumin",
+      "Salt and pepper to taste",
+      "100 g crumbled feta cheese (optional)"
+    ],
+    "steps": [
+      "Rinse quinoa thoroughly in a fine sieve under running water.",
+      "Bring vegetable broth to a boil and add quinoa.",
+      "Reduce heat, cover, and simmer for 15 minutes until all liquid is absorbed.",
+      "Fluff with a fork and let cool to room temperature.",
+      "In a large bowl, combine tomatoes, cucumber, parsley, mint, and spring onions.",
+      "Add the cooled quinoa to the bowl.",
+      "Whisk lemon juice, olive oil, cumin, salt, and pepper together.",
+      "Pour dressing over the salad and toss gently but thoroughly.",
+      "Taste and adjust seasoning. Crumble feta over top if using.",
+      "Serve at room temperature or chilled."
+    ],
+    "tips": [
+      "Make this salad ahead — it tastes even better after a few hours as flavours meld.",
+      "If making ahead, add the dressing just before serving to keep vegetables crisp.",
+      "Add protein: grilled chicken, chickpeas, or hard-boiled eggs for a full meal."
+    ],
+    "commonMistakes": [
+      "Not rinsing quinoa — this removes the bitter coating.",
+      "Skipping the cooling step — warm quinoa doesn't absorb dressing well.",
+      "Underusing herbs — this salad is meant to be herbaceous."
+    ],
+    "substitutions": [
+      "Quinoa → couscous, GF or otherwise, or brown rice",
+      "Mint → basil or cilantro",
+      "Feta → halloumi or labneh"
+    ],
+    "tags": ["salad", "vegetarian", "lunch", "summer"],
+    "difficulty": "easy",
+    "time": 30,
+    "servings": 4,
+    "image": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=900&auto=format&fit=crop&q=80",
+    "glutenFree": true,
+    "dairyFree": false,
+    "fiveIngredients": false,
+    "featured": true,
+    "category": "lunch"
+  },
+  {
+    "id": "8",
+    "slug": "banana-oat-cookies",
+    "title": "Banana Oat Cookies",
+    "shortDescription": "Just three ingredients create these naturally sweet, chewy little wonders.",
+    "description": "Perhaps the easiest cookies ever made, these banana oat cookies need just three simple ingredients: ripe bananas, GF oats, and optional chocolate chips. No butter, no sugar, no eggs — yet they're incredibly satisfying. Soft, chewy, and wholesome for morning coffee or after-school snacks.",
+    "ingredients": [
+      "2 ripe bananas, mashed",
+      "200 g GF rolled oats",
+      "100 g dark chocolate chips (optional)",
+      "½ tsp cinnamon (optional)",
+      "Pinch of sea salt"
+    ],
+    "steps": [
+      "Preheat oven to 175 °C and line a baking tray with baking paper.",
+      "Mash bananas thoroughly in a large bowl until mostly smooth with some small chunks remaining.",
+      "Stir in oats, chocolate chips if using, cinnamon, and salt until well combined.",
+      "Drop spoonfuls onto the prepared tray, spacing them about 5 cm apart.",
+      "Flatten each slightly with the back of a fork.",
+      "Bake for 15–18 minutes until the edges are golden and the centres just set.",
+      "Cool on the tray for 5 minutes, then transfer to a wire rack.",
+      "Store in an airtight container for up to 5 days."
+    ],
+    "tips": [
+      "Use very ripe bananas with brown spots — they're sweeter and easier to mash.",
+      "Don't overbake or they'll be dry — pull them out while still slightly soft.",
+      "Make a double batch — these disappear quickly."
+    ],
+    "commonMistakes": [
+      "Using bananas that aren't ripe enough — the cookies won't hold together.",
+      "Overbaking — bake until just set, not golden brown.",
+      "Spreading the mixture too thin — the cookies become too crispy."
+    ],
+    "substitutions": [
+      "Chocolate chips → dried berries, coconut flakes, or nuts",
+      "Cinnamon → vanilla extract or a pinch of nutmeg",
+      "Bananas → unsweetened applesauce"
+    ],
+    "tags": ["cookies", "breakfast", "snack", "budget-friendly"],
+    "difficulty": "easy",
+    "time": 30,
+    "servings": 12,
+    "image": "https://images.unsplash.com/photo-1590080876286-84d1ddbb0666?w=900&auto=format&fit=crop&q=80",
+    "glutenFree": true,
+    "dairyFree": true,
+    "fiveIngredients": true,
+    "featured": true,
+    "category": "snack"
+  },
+  {
+    "id": "9",
+    "slug": "chicken-stew-rice",
+    "title": "Chicken Stew with Rice",
+    "shortDescription": "Warming comfort stew with tender chicken and vegetables",
+    "description": "This hearty one-pot chicken stew is the ultimate comfort meal. Tender chicken, soft vegetables, and a rich broth come together to create something truly nourishing. Served over fluffy rice, it's the kind of meal that fills you up and makes you feel cared for. Perfect for family dinners or batch cooking.",
+    "ingredients": [
+      "600 g chicken fillets, cut into chunks",
+      "300 g white rice",
+      "3 carrots, sliced",
+      "2 onions, diced",
+      "3 garlic cloves, minced",
+      "500 ml chicken broth",
+      "2 tbsp olive oil",
+      "1 tsp dried thyme",
+      "Salt and pepper to taste"
+    ],
+    "steps": [
+      "Heat olive oil in a large pot. Cook onions and garlic until soft, about 5 minutes.",
+      "Add chicken and brown on all sides, about 4 minutes.",
+      "Add carrots, thyme, and broth. Bring to a boil.",
+      "Reduce heat and simmer covered for 25 minutes.",
+      "Cook rice separately per package instructions.",
+      "Season stew and serve over rice."
+    ],
+    "tips": [
+      "Save leftovers for Tuesday — the stew gets even better overnight.",
+      "Make it ahead and reheat for even deeper flavour.",
+      "Add frozen peas in the last 5 minutes for extra colour."
+    ],
+    "commonMistakes": [
+      "Cutting chicken into pieces too small — they become mushy.",
+      "Skipping the browning step — it adds essential flavour.",
+      "Overcooking the chicken — it becomes dry and tough."
+    ],
+    "substitutions": [
+      "Chicken → pork shoulder or beef chuck",
+      "Carrots → parsnips or celery",
+      "Thyme → rosemary or bay leaves"
+    ],
+    "tags": ["dinner", "comfort-food", "family-friendly", "one-pot"],
+    "difficulty": "easy",
+    "time": 60,
+    "servings": 4,
+    "image": "https://images.unsplash.com/photo-1585238341710-4b4e6416baeb?w=900&auto=format&fit=crop&q=80",
+    "glutenFree": true,
+    "dairyFree": true,
+    "fiveIngredients": false,
+    "featured": false,
+    "category": "dinner"
+  },
+  {
+    "id": "10",
+    "slug": "creamy-leftover-soup",
+    "title": "Creamy Leftover Soup",
+    "shortDescription": "Transform yesterday's stew into a silky, elegant soup",
+    "description": "This elegant soup shows how a simple leftover becomes restaurant-quality in minutes. Partial blending creates a velvety texture while maintaining heartiness. Finish with fresh parsley and a drizzle of olive oil for a stunning presentation that feels indulgent yet requires minimal effort.",
+    "ingredients": [
+      "Leftover chicken stew from Monday",
+      "200 ml heavy cream",
+      "200 ml extra chicken broth",
+      "Fresh parsley to garnish",
+      "Salt and pepper to taste"
+    ],
+    "steps": [
+      "Reheat stew in a pot over medium heat, adding broth to loosen.",
+      "Partially blend with a hand blender — leave some chunks for texture.",
+      "Stir in heavy cream and bring to a gentle simmer.",
+      "Adjust seasoning and serve with fresh parsley."
+    ],
+    "tips": [
+      "Partial blending gives the best of both worlds — creamy yet hearty.",
+      "Use an immersion blender to make this quick and easy.",
+      "Add a splash of brandy or dry white wine for extra sophistication."
+    ],
+    "commonMistakes": [
+      "Over-blending — you want some texture remaining.",
+      "Boiling after adding cream — it can separate.",
+      "Not adjusting seasoning — soups need more salt than stews."
+    ],
+    "substitutions": [
+      "Heavy cream → crème fraîche or Greek yogurt",
+      "Broth → vegetable broth or white wine",
+      "Parsley → basil or dill"
+    ],
+    "tags": ["soup", "leftovers", "elegant", "quick"],
+    "difficulty": "easy",
+    "time": 15,
+    "servings": 4,
+    "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=900&auto=format&fit=crop&q=80",
+    "glutenFree": true,
+    "dairyFree": false,
+    "fiveIngredients": false,
+    "featured": false,
+    "category": "soup"
+  },
+  {
+    "id": "11",
+    "slug": "gf-pasta-tomato",
+    "title": "Gluten-Free Pasta & Tomato Sauce",
+    "shortDescription": "Fresh spinach and tomato sauce for a quick weeknight dinner",
+    "description": "This simple, vibrant pasta dish proves that quality ingredients and proper technique can elevate even the most basic meal. Using gluten-free pasta with a homemade tomato sauce and fresh wilted spinach creates something restaurant-quality in under 20 minutes. The secret is saving the pasta water to create a silky sauce.",
+    "ingredients": [
+      "400 g gluten-free pasta",
+      "2 x 400g canned tomatoes",
+      "2 tbsp tomato paste",
+      "100 g fresh spinach",
+      "3 garlic cloves, minced",
+      "2 tbsp olive oil",
+      "1 tsp dried oregano",
+      "Salt and pepper",
+      "Parmesan to serve"
+    ],
+    "steps": [
+      "Cook pasta per package instructions. Reserve a cup of pasta water before draining.",
+      "Fry garlic in olive oil 1 minute. Add tomatoes and paste. Simmer 15 minutes.",
+      "Stir in spinach until wilted, about 2 minutes.",
+      "Toss pasta in sauce, loosening with pasta water as needed.",
+      "Serve with grated Parmesan."
+    ],
+    "tips": [
+      "Pasta water makes the sauce silky — do not skip saving it.",
+      "Fresh basil stirred in at the end adds brightness.",
+      "Use San Marzano tomatoes if possible — they're sweeter."
+    ],
+    "commonMistakes": [
+      "Overcooking pasta — cook it 1 minute under the package time.",
+      "Not saving pasta water — it's crucial for sauce consistency.",
+      "Adding salt before tasting — adjust at the end."
+    ],
+    "substitutions": [
+      "Fresh spinach → kale, arugula, or omit",
+      "Canned tomatoes → fresh tomatoes (3-4 large)",
+      "Oregano → basil or thyme"
+    ],
+    "tags": ["pasta", "quick-dinner", "vegetarian", "lunch"],
+    "difficulty": "easy",
+    "time": 25,
+    "servings": 2,
+    "image": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=900&auto=format&fit=crop&q=80",
+    "glutenFree": true,
+    "dairyFree": false,
+    "fiveIngredients": false,
+    "featured": false,
+    "category": "pasta"
+  },
+  {
+    "id": "12",
+    "slug": "oven-baked-salmon",
+    "title": "Oven-Baked Salmon with Potatoes",
+    "shortDescription": "Crispy salmon with roasted potatoes and herbs",
+    "description": "This one-pan dinner is elegant enough for guests yet simple enough for a weeknight. The salmon becomes buttery and tender while roasting alongside crispy potatoes, all infused with lemon and thyme. One tray, minimal cleanup, maximum satisfaction.",
+    "ingredients": [
+      "4 salmon fillets (500 g)",
+      "800 g potatoes, halved",
+      "2 tbsp olive oil",
+      "1 lemon, sliced",
+      "2 garlic cloves, minced",
+      "1 tsp dried thyme",
+      "Salt and black pepper"
+    ],
+    "steps": [
+      "Preheat oven to 200°C. Toss potatoes with oil, salt, and thyme on a baking tray.",
+      "Roast potatoes 20 minutes until beginning to crisp.",
+      "Push potatoes aside, place salmon in centre. Top with garlic and lemon.",
+      "Roast 15–18 minutes more until salmon flakes easily.",
+      "Serve from the tray."
+    ],
+    "tips": [
+      "Save leftover potatoes for Friday shakshuka.",
+      "Don't skip the lemon — it's essential to the flavour.",
+      "Check salmon for doneness by gently pressing the flesh — it should flake."
+    ],
+    "commonMistakes": [
+      "Overcooking salmon — pull it at the first sign of flaking.",
+      "Not seasoning the potatoes — they need generous salt.",
+      "Using salmon that's too thick — it cooks unevenly."
+    ],
+    "substitutions": [
+      "Salmon → trout, mackerel, or white fish",
+      "Potatoes → sweet potatoes or root vegetables",
+      "Thyme → rosemary or dill"
+    ],
+    "tags": ["fish", "dinner", "one-pan", "healthy"],
+    "difficulty": "easy",
+    "time": 45,
+    "servings": 4,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=900&auto=format&fit=crop&q=80",
+    "glutenFree": true,
+    "dairyFree": true,
+    "fiveIngredients": false,
+    "featured": false,
+    "category": "fish"
+  }
+]
